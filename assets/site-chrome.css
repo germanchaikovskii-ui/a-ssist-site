@@ -1,36 +1,38 @@
-/* Nordic Labs Tech header and footer dimensions, typography and colors. */
+/* A-SSIST palette with Nordic Labs Tech typography and layout. */
 .site-header, .site-footer { font-family: Arial, Helvetica, sans-serif; }
 .site-header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: #041521;
-  color: #fff;
-  border-bottom: 1px solid #ffffff22;
+  background: var(--surface);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
 }
 .site-header .wrap, .site-footer .wrap { width: min(calc(100% - 96px), 1240px); }
 .header-inner, .navigation, .brand { display: flex; align-items: center; }
 .header-inner { justify-content: space-between; gap: 24px; min-height: 88px; }
 .brand { flex-shrink: 0; gap: 12px; text-decoration: none; }
-.company-mark { width: 48px; height: 48px; padding: 5px 2px; object-fit: contain; filter: brightness(0) invert(1); }
+.company-mark, .footer-mark { object-fit: contain; filter: brightness(0) invert(1); }
+.company-mark { width: 48px; height: 48px; padding: 5px 2px; }
 .company-wordmark { font: 700 25px/1.15 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -.06em; }
 .navigation { gap: 18px; }
 .navigation a, .footer-links a {
   display: inline-flex;
   align-items: center;
-  color: #d1e0e7;
+  color: var(--muted);
   text-decoration: none;
 }
 .navigation a { min-height: 44px; font-size: 13px; white-space: nowrap; }
-:is(.navigation, .footer-links) a:is(:hover, [aria-current="page"]) { color: #58e7ca; }
-:is(.site-header, .site-footer) :focus-visible { outline: 3px solid #58e7ca; outline-offset: 4px; }
-.menu-toggle { display: none; min-height: 44px; border: 1px solid #66818d; border-radius: 4px; background: transparent; padding: 9px 12px; color: white; font: 12px Arial, sans-serif; }
-.site-footer { padding-block: 22px; border-top: 1px solid #31505e; background: #041521; color: #c2d4dd; font-size: 12px; line-height: 1.5; }
+:is(.navigation, .footer-links) a:is(:hover, [aria-current="page"]) { color: var(--ink); text-decoration: underline; text-underline-offset: .35em; }
+:is(.site-header, .site-footer) :focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.menu-toggle { display: none; min-height: 44px; border: 1px solid #737373; border-radius: 4px; background: transparent; padding: 9px 12px; color: var(--ink); font: 12px Arial, sans-serif; }
+.site-footer { padding-block: 22px; border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 12px; line-height: 1.5; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
 .footer-company { display: grid; flex-shrink: 0; gap: 5px; }
-.footer-company > a { display: inline-flex; align-items: center; gap: 9px; color: white; font-size: 16px; font-weight: 600; text-decoration: none; }
-.footer-company > a img { flex: none; width: 28px; height: 28px; background: white; border-radius: 3px; }
-.footer-company > span { color: #aac1cd; font-size: 11px; }
+.footer-company > a { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; }
+.footer-mark { flex: none; width: 28px; height: 28px; padding: 3px 1px; }
+.footer-company > span { font-size: 11px; }
+.footer-company a:hover { color: var(--ink); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 22px; }
 .footer-links a { min-height: 36px; font-size: 12px; }
 
@@ -54,8 +56,8 @@
     align-items: stretch;
     gap: 4px;
     padding: 18px 20px;
-    background: #041521;
-    border-bottom: 1px solid #31505e;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
   }
   .site-header.is-enhanced .navigation.is-open { display: flex; }
   .site-header.is-enhanced .navigation a { padding-inline: 9px; }
