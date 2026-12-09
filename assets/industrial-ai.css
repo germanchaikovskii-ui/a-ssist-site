@@ -30,12 +30,7 @@
   display: grid;
   grid-template-columns: repeat(24, minmax(0, 1fr));
   grid-template-rows: .4fr .6fr 1fr .4fr;
-  gap: 0;
   align-items: end;
-  padding: clamp(.5rem, 1.7vw, 1.4rem);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: linear-gradient(145deg, #1d1d1e, #141415);
 }
 .mosaic-device {
   align-self: end;
@@ -83,3 +78,6 @@
   .ai-chapter-inner { grid-template-columns: minmax(0, 1fr); }
   .ai-chapter--reverse :is(.ai-copy, .ai-visual) { grid-area: auto; }
 }
+
+.why-page .page-intro { padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.why-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; }
