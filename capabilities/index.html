@@ -18,23 +18,31 @@
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site-chrome.css">
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="header">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/" aria-label="A-SSIST home"><img src="/assets/assist-mark.png" alt="" width="34" height="34">A-SSIST</a>
-      <nav class="navigation" aria-label="Main navigation"><a href="/">Product</a>
-<a href="/capabilities/" aria-current="page">Capabilities</a>
-<a href="/implementation/">Implementation</a>
-<a href="/demo/" class="button button-small">Request a demo</a></nav>
+      <a class="brand" href="/" aria-label="A-SSIST home">
+        <img class="company-mark" src="/assets/assist-mark.png" alt="" width="48" height="48">
+        <span class="company-wordmark">A-SSIST</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="/">Product</a>
+        <a href="/capabilities/" aria-current="page">Capabilities</a>
+        <a href="/implementation/">Implementation</a>
+        <a href="/demo/">Request a demo</a>
+      </nav>
     </div>
   </header>
   <main id="main">
 
     <section class="page-intro wrap" aria-labelledby="page-title">
       <h1 id="page-title">Executive capabilities</h1>
-      <p class="lead">See how A-SSIST works on iPhone and iPad. These screens use illustrative data from the Northstar demo.</p>
+      <p class="lead">Ask questions, get briefed and follow up on the web, iPhone and iPad. The mobile screens below use illustrative data from the Northstar demo.</p>
       <nav class="jump-links" aria-label="Capabilities on this page"><a href="#assist-overview">Executive overview</a>
 <a href="#assist-organization">Organization</a>
 <a href="#assist-conversations">Department conversations</a>
@@ -44,7 +52,7 @@
     </section>
   <section class="assist-example assist-example--overview" aria-labelledby="assist-overview">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Executive overview</p>
         <h2 id="assist-overview">Start with what needs your attention.</h2>
         <ul class="story-tasks assist-tasks">
@@ -52,7 +60,7 @@
           <li><span aria-hidden="true">✓</span><div><strong>Check in whenever you need to.</strong> A-SSIST uses the latest available information from connected company modules and respects your access rights.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-priority-home.webp" width="834" height="1200" alt="Executive overview on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-priority-home.webp" width="424" height="920" alt="Executive priorities on iPhone" loading="lazy" decoding="async"></div>
       </div>
@@ -60,7 +68,7 @@
   </section>
   <section class="assist-example assist-example--organization" aria-labelledby="assist-organization">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Organization</p>
         <h2 id="assist-organization">See who is working on what.</h2>
         <ul class="story-tasks assist-tasks">
@@ -68,7 +76,7 @@
           <li><span aria-hidden="true">✓</span><div><strong>Open a department brief.</strong> Review the team’s priorities and current tasks.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-organization-chart.webp" width="834" height="1200" alt="Interactive organization chart on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-department-brief.webp" width="423" height="920" alt="Finance department brief on iPhone" loading="lazy" decoding="async"></div>
       </div>
@@ -76,7 +84,7 @@
   </section>
   <section class="assist-example assist-example--conversations" aria-labelledby="assist-conversations">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Department conversations</p>
         <h2 id="assist-conversations">Ask a question in the right context.</h2>
         <ul class="story-tasks assist-tasks">
@@ -84,7 +92,7 @@
           <li><span aria-hidden="true">✓</span><div><strong>Use the answer to follow up.</strong> Ask about a priority or an outstanding task before you speak with the team.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-department-conversation.webp" width="834" height="1200" alt="Department assistant conversation on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-department-conversation.webp" width="424" height="920" alt="Finance department conversation on iPhone" loading="lazy" decoding="async"></div>
       </div>
@@ -92,7 +100,7 @@
   </section>
   <section class="assist-example assist-example--meetings" aria-labelledby="assist-meetings">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Meeting preparation</p>
         <h2 id="assist-meetings">Walk into the meeting prepared.</h2>
         <ul class="story-tasks assist-tasks">
@@ -100,7 +108,7 @@
           <li><span aria-hidden="true">✓</span><div><strong>Prepare your questions.</strong> Use the meeting brief to decide what to raise.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-meeting-preparation.webp" width="834" height="1200" alt="Project steering committee preparation on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-meeting-preparation.webp" width="424" height="920" alt="Meeting preparation on iPhone" loading="lazy" decoding="async"></div>
       </div>
@@ -108,7 +116,7 @@
   </section>
   <section class="assist-example assist-example--risks" aria-labelledby="assist-risks">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Risks and follow-up</p>
         <h2 id="assist-risks">See which risks need action.</h2>
         <ul class="story-tasks assist-tasks">
@@ -116,7 +124,7 @@
           <li><span aria-hidden="true">✓</span><div><strong>Check the next action.</strong> Use the risk brief to follow up with the responsible team.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-risk-action-brief.webp" width="834" height="1200" alt="Risk briefing on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-risk-action-brief.webp" width="424" height="920" alt="Risk action briefing on iPhone" loading="lazy" decoding="async"></div>
       </div>
@@ -124,7 +132,7 @@
   </section>
   <section class="assist-example assist-example--finance" aria-labelledby="assist-finance">
     <div class="wrap assist-example-inner">
-      <div class="assist-copy">
+      <div class="assist-copy" data-reveal>
         <p class="eyebrow">Business performance</p>
         <h2 id="assist-finance">Ask how the business is doing.</h2>
         <ul class="story-tasks assist-tasks">
@@ -132,33 +140,34 @@
           <li><span aria-hidden="true">✓</span><div><strong>Follow up on the figures.</strong> Check the information behind an answer before discussing it with your team.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media">
+      <div class="assist-examples-media" data-reveal>
         <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-assistant-financial-brief.webp" width="834" height="1200" alt="Financial assistant briefing on iPad" loading="lazy" decoding="async"></div>
         <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-assistant-financial-brief.webp" width="424" height="920" alt="Financial briefing on iPhone" loading="lazy" decoding="async"></div>
       </div>
     </div>
   </section>
     <section class="end-panel">
-      <div class="wrap end-inner">
+      <div class="wrap end-inner" data-reveal>
         <div><h2>See the full workflow.</h2><p>Request a walkthrough of the capabilities most relevant to your team.</p></div>
         <a class="button" href="/demo/">Request a demo <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
   </main>
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-main">
-        <div><a class="brand" href="/" aria-label="A-SSIST home"><img src="/assets/assist-mark.png" alt="" width="34" height="34">A-SSIST</a><p>Executive assistant for iPhone and iPad.</p></div>
-        <nav class="footer-nav" aria-label="Footer navigation"><a href="/">Product</a>
-<a href="/capabilities/" aria-current="page">Capabilities</a>
-<a href="/implementation/">Implementation</a>
-<a href="/demo/">Request a demo</a></nav>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-company">
+        <a href="https://nordiclabs.tech/"><img src="/assets/nordic-labs-emblem.png" alt="" width="28" height="28">Nordic Labs Tech Oy</a>
+        <span>© 2026 · Finland · Y-tunnus 3668654-2</span>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 <a href="https://nordiclabs.tech/">Nordic Labs Tech Oy</a> · Finland · Business ID 3668654-2</span>
-        <div><a href="https://nordiclabs.tech/terms/">Terms of Use</a><a href="https://nordiclabs.tech/privacy/">Privacy Policy</a></div>
-      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/">Product</a>
+        <a href="/capabilities/" aria-current="page">Capabilities</a>
+        <a href="/implementation/">Implementation</a>
+        <a href="/demo/">Request a demo</a>
+        <a href="https://nordiclabs.tech/terms/">Terms of Use</a>
+        <a href="https://nordiclabs.tech/privacy/">Privacy Policy</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -8,7 +8,7 @@ if (gallery) {
   const announcement = gallery.querySelector('[data-announcement]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0;
-  let playing = !reducedMotion.matches;
+  let playing = false;
   let visible = false;
   let timer;
 

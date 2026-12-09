@@ -18,16 +18,24 @@
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site-chrome.css">
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="header">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/" aria-label="A-SSIST home"><img src="/assets/assist-mark.png" alt="" width="34" height="34">A-SSIST</a>
-      <nav class="navigation" aria-label="Main navigation"><a href="/">Product</a>
-<a href="/capabilities/">Capabilities</a>
-<a href="/implementation/">Implementation</a>
-<a href="/demo/" aria-current="page" class="button button-small">Request a demo</a></nav>
+      <a class="brand" href="/" aria-label="A-SSIST home">
+        <img class="company-mark" src="/assets/assist-mark.png" alt="" width="48" height="48">
+        <span class="company-wordmark">A-SSIST</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="/">Product</a>
+        <a href="/capabilities/">Capabilities</a>
+        <a href="/implementation/">Implementation</a>
+        <a href="/demo/" aria-current="page">Request a demo</a>
+      </nav>
     </div>
   </header>
   <main id="main">
@@ -36,11 +44,11 @@
       <div class="wrap demo-inner">
         <div>
           <h1 id="page-title">See A-SSIST in action.</h1>
-          <p class="lead">Request an executive demo and discuss which teams, workflows and data sources to connect for your organization.</p>
+          <p class="lead">See how executives and teams use A-SSIST on the web, iPhone and iPad. Tell us which workflows and data sources you would like to connect.</p>
           <div class="actions"><a class="button" href="mailto:a-ssist@nordiclabs.tech?subject=A-SSIST%20executive%20demo">Email us to request a demo <span aria-hidden="true">↗</span></a></div>
           <a class="contact-email" href="mailto:a-ssist@nordiclabs.tech">a-ssist@nordiclabs.tech</a>
         </div>
-        <div class="demo-card">
+        <div class="demo-card" data-reveal>
           <h2>What we can cover</h2>
           <ul><li>Daily priorities and department briefings</li><li>Meeting preparation and risk follow-up</li><li>Workflow integration and access rights</li></ul>
           <p>Tell us which workflow you would like to explore first.</p>
@@ -49,19 +57,20 @@
     </section>
 
   </main>
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-main">
-        <div><a class="brand" href="/" aria-label="A-SSIST home"><img src="/assets/assist-mark.png" alt="" width="34" height="34">A-SSIST</a><p>Executive assistant for iPhone and iPad.</p></div>
-        <nav class="footer-nav" aria-label="Footer navigation"><a href="/">Product</a>
-<a href="/capabilities/">Capabilities</a>
-<a href="/implementation/">Implementation</a>
-<a href="/demo/" aria-current="page">Request a demo</a></nav>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-company">
+        <a href="https://nordiclabs.tech/"><img src="/assets/nordic-labs-emblem.png" alt="" width="28" height="28">Nordic Labs Tech Oy</a>
+        <span>© 2026 · Finland · Y-tunnus 3668654-2</span>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 <a href="https://nordiclabs.tech/">Nordic Labs Tech Oy</a> · Finland · Business ID 3668654-2</span>
-        <div><a href="https://nordiclabs.tech/terms/">Terms of Use</a><a href="https://nordiclabs.tech/privacy/">Privacy Policy</a></div>
-      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/">Product</a>
+        <a href="/capabilities/">Capabilities</a>
+        <a href="/implementation/">Implementation</a>
+        <a href="/demo/" aria-current="page">Request a demo</a>
+        <a href="https://nordiclabs.tech/terms/">Terms of Use</a>
+        <a href="https://nordiclabs.tech/privacy/">Privacy Policy</a>
+      </nav>
     </div>
   </footer>
 </body>
