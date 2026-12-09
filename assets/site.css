@@ -102,15 +102,13 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
   font-size: 13px;
 }
 .hero-control button:hover { background: #282828; }
-.product-tour, .assist-example-inner, .demo-inner {
+.assist-example-inner, .demo-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(2rem, 5.25vw, 5.5rem);
   padding-block: clamp(3rem, 7vw, 6.25rem);
 }
-.product-tour { border-bottom: 1px solid var(--line); }
-.tour-copy p { margin-top: 1.05rem; max-width: 36rem; color: var(--muted); font-size: 1.07rem; }
 .assist-copy h2 { margin-top: .75rem; }
 .assist-devices, .assist-examples-media { display: flex; justify-content: center; align-items: flex-end; gap: clamp(.65rem, 2vw, 1.4rem); }
 .assist-device {
@@ -133,31 +131,12 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
 .assist-controls span, .assist-demo-note { color: var(--muted); font-size: .8rem; }
 .assist-demo-note { margin-top: .65rem; text-align: center; }
 
-.features, .implementation-band, .end-panel { padding-block: clamp(3rem, 7vw, 6.25rem); }
-.section-intro { max-width: 49rem; }
-.section-intro p, .end-inner p { max-width: 38rem; margin-top: .85rem; font-size: 1.07rem; color: var(--muted); }
-.feature-grid, .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 2rem; }
-.feature-grid > *, .steps li, .demo-card {
-  position: relative;
+.demo-card {
   padding: clamp(1.2rem, 2.6vw, 2.15rem);
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--panel);
 }
-.feature-grid > a { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) 1rem; text-decoration: none; }
-.feature-grid > a:hover { background: #232324; border-color: #ffffff60; }
-.feature-grid h3 { grid-column: 1; }
-.feature-grid p { grid-column: 1 / -1; color: var(--muted); }
-.feature-grid span { grid-column: 2; grid-row: 1; }
-.workflow-grid p, .steps p { margin-top: .45rem; color: var(--muted); }
-.implementation-band {
-  border-block: 1px solid var(--line);
-  background: linear-gradient(90deg, #121213 12%, #121213d4 60%, #1212139e), url('a-ssist/integration-workflow.webp') center / cover;
-}
-.implementation-band .text-link { margin-top: 1rem; }
-.steps { padding: 0; counter-reset: step; list-style: none; }
-.steps li { counter-increment: step; }
-.steps li::before { content: '0' counter(step); display: block; margin-bottom: .75rem; color: var(--muted); font-size: .75rem; }
 
 .page-intro { padding-block: clamp(3.2rem, 8vw, 7rem) clamp(2rem, 4.5vw, 3.75rem); }
 .page-intro h1, .demo-inner h1 { max-width: 58rem; }
@@ -180,9 +159,9 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
 .assist-tasks strong { color: var(--ink); }
 .assist-examples-media { justify-content: center; align-items: center; }
 
-.end-panel { background: #ededea; color: #191919; }
+.end-panel { padding-block: clamp(3rem, 7vw, 6.25rem); background: #ededea; color: #191919; }
 .end-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem 2.5rem; flex-wrap: wrap; }
-.end-inner p { color: #484846; }
+.end-inner p { max-width: 38rem; margin-top: .85rem; color: #484846; font-size: 1.07rem; }
 .end-panel .button { border-color: #191919; background: #191919; color: #f4f3ef; }
 .end-panel .button:hover { background: #393939; }
 .end-panel .button:focus-visible { outline-color: #191919; }
@@ -203,10 +182,6 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
 @media (max-width: 1050px) {
   .wrap { width: calc(100% - 56px); }
 }
-@media (max-width: 850px) {
-  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .workflow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
 @media (max-width: 760px) {
   html { scroll-padding-top: 86px; }
   .wrap { width: calc(100% - 32px); }
@@ -214,12 +189,8 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
   .hero-inner { padding-bottom: 4.65rem; }
   .hero-control { right: 16px; bottom: .85rem; }
   .hero::after { background: linear-gradient(0deg, #0b0b0bf2 9%, #0b0b0bbf 59%, #0b0b0b35); }
-  .product-tour, .assist-example-inner, .demo-inner { grid-template-columns: minmax(0, 1fr); }
+  .assist-example-inner, .demo-inner { grid-template-columns: minmax(0, 1fr); }
   .assist-example:nth-of-type(odd) :is(.assist-copy, .assist-examples-media) { grid-area: auto; }
-  .steps, .workflow-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-copy { max-width: 34rem; }
   .assist-devices, .assist-examples-media { gap: 1.1rem; }
-}
-@media (max-width: 420px) {
-  .features .feature-grid { grid-template-columns: minmax(0, 1fr); }
 }

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101011">
-  <title>Executive capabilities | A-SSIST</title>
-  <meta name="description" content="Explore A-SSIST executive briefings, department conversations, meeting preparation, risk follow-up and financial reporting.">
+  <title>Product capabilities | A-SSIST</title>
+  <meta name="description" content="See how A-SSIST presents findings from Industrial AI agents, from executive briefings and department questions to meetings, risks and business performance.">
   <link rel="canonical" href="https://assist.nordiclabs.tech/capabilities/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="A-SSIST">
-  <meta property="og:title" content="Executive capabilities | A-SSIST">
-  <meta property="og:description" content="Explore A-SSIST executive briefings, department conversations, meeting preparation, risk follow-up and financial reporting.">
+  <meta property="og:title" content="Product capabilities | A-SSIST">
+  <meta property="og:description" content="See how A-SSIST presents findings from Industrial AI agents, from executive briefings and department questions to meetings, risks and business performance.">
   <meta property="og:url" content="https://assist.nordiclabs.tech/capabilities/">
   <meta property="og:image" content="https://assist.nordiclabs.tech/assets/social.jpg">
   <meta property="og:image:alt" content="A-SSIST executive briefing on iPad and iPhone">
@@ -19,6 +19,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/assets/site-chrome.css">
+  <link rel="stylesheet" href="/assets/industrial-ai.css">
   <script src="/assets/site.js" defer></script>
 </head>
 <body>
@@ -34,6 +35,7 @@
         <a href="/">Product</a>
         <a href="/capabilities/" aria-current="page">Capabilities</a>
         <a href="/implementation/">Implementation</a>
+        <a href="/supply-chain/">Supply Chain</a>
         <a href="/demo/">Request a demo</a>
       </nav>
     </div>
@@ -41,29 +43,78 @@
   <main id="main">
 
     <section class="page-intro wrap" aria-labelledby="page-title">
-      <h1 id="page-title">Executive capabilities</h1>
-      <p class="lead">Ask questions, get briefed and follow up on the web, iPhone and iPad. The mobile screens below use illustrative data from the Northstar demo.</p>
-      <nav class="jump-links" aria-label="Capabilities on this page"><a href="#assist-overview">Executive overview</a>
+      <h1 id="page-title">Product capabilities</h1>
+      <p class="lead">A-SSIST brings the work of Industrial AI agents into the executive workspace. See the latest findings, follow them to the source and ask questions in the context of a team, decision or workflow.</p>
+      <nav class="jump-links" aria-label="Capabilities on this page"><a href="#intelligence-layer">Industrial AI foundation</a>
+<a href="#assist-data-access">Data access</a>
+<a href="#assist-overview">Executive overview</a>
 <a href="#assist-organization">Organization</a>
 <a href="#assist-conversations">Department conversations</a>
 <a href="#assist-meetings">Meeting preparation</a>
 <a href="#assist-risks">Risks and follow-up</a>
 <a href="#assist-finance">Business performance</a></nav>
     </section>
-  <section class="assist-example assist-example--overview" aria-labelledby="assist-overview">
+    <section class="ai-chapter" id="intelligence-layer" aria-labelledby="intelligence-layer-title">
+      <div class="wrap ai-chapter-inner">
+        <div class="ai-copy" data-reveal>
+          <p class="eyebrow">Industrial AI foundation</p>
+          <h2 id="intelligence-layer-title">See the findings behind every briefing.</h2>
+          <p>Specialist agents review selected company records, flag changes and prepare findings with source references. In A-SSIST, leaders can ask what changed, see the supporting information they can access and follow up with the responsible team.</p>
+          <a class="text-link" href="https://nordiclabs.tech/industrial/conventional/#agents-title">See Industrial AI agent examples at Nordic Labs Tech <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="ai-visual" data-reveal>
+          <figure class="ai-diagram">
+            <figcaption>From business records to A-SSIST</figcaption>
+            <ol class="ai-layers" reversed>
+              <li><strong>A-SSIST</strong> Briefings, questions and follow-up for authorized users</li>
+              <li><strong>Specialist Industrial AI agents</strong> Review documents, compare requirements and flag exceptions</li>
+              <li><strong>Connected business processes</strong> Source records from workflows such as procurement, projects and operations</li>
+            </ol>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="ai-chapter ai-chapter--raised ai-chapter--reverse" id="assist-data-access" aria-labelledby="assist-data-access-title">
+      <div class="wrap ai-chapter-inner">
+        <div class="ai-copy" data-reveal>
+          <p class="eyebrow">Data access</p>
+          <h2 id="assist-data-access-title">Keep the right information in front of each user.</h2>
+          <p>A-SSIST presents results according to each user’s access rights. A separate anonymization gateway governs optional requests to external AI. That boundary checks and sanitizes the model request before it leaves the organization.</p>
+          <a class="text-link" href="/implementation/#external-ai">Read about the anonymization gateway <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="ai-visual" data-reveal>
+          <figure class="ai-diagram">
+            <figcaption>Optional route to an external AI model</figcaption>
+            <ol class="ai-boundary-flow">
+              <li class="ai-boundary-node"><strong>Internal agents</strong> Work with the original records inside the organization’s controlled environment.</li>
+              <li class="ai-boundary-edge"><span aria-hidden="true">↓</span> Request for external analysis</li>
+              <li class="ai-boundary-node ai-boundary-node--gate"><strong>Anonymization gateway</strong> Minimize the request, remove or mask identifying details and check it against the agreed policy.</li>
+              <li class="ai-boundary-edge"><span aria-hidden="true">↓</span> Policy-approved, sanitized request only</li>
+              <li class="ai-boundary-node ai-boundary-node--external"><strong>Approved external model</strong> Returns an answer for assessment inside the organization.</li>
+            </ol>
+            <p class="ai-boundary-note">If the gateway cannot sufficiently sanitize the request or the destination is outside policy, the request stays internal for processing or review.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+  <section class="assist-example assist-example--overview" id="assist-overview" aria-labelledby="assist-overview-title">
     <div class="wrap assist-example-inner">
       <div class="assist-copy" data-reveal>
         <p class="eyebrow">Executive overview</p>
-        <h2 id="assist-overview">Start with what needs your attention.</h2>
+        <h2 id="assist-overview-title">Start with what needs your attention.</h2>
         <ul class="story-tasks assist-tasks">
           <li><span aria-hidden="true">✓</span><div><strong>See the latest briefing.</strong> Review priorities, upcoming meetings and decisions in one place.</div></li>
           <li><span aria-hidden="true">✓</span><div><strong>Check in whenever you need to.</strong> A-SSIST uses the latest available information from connected company modules and respects your access rights.</div></li>
         </ul>
       </div>
-      <div class="assist-examples-media" data-reveal>
-        <div class="assist-device assist-device--tablet"><img src="/assets/a-ssist/ipad-priority-home.webp" width="834" height="1200" alt="Executive overview on iPad" loading="lazy" decoding="async"></div>
-        <div class="assist-device assist-device--phone"><img src="/assets/a-ssist/iphone-priority-home.webp" width="424" height="920" alt="Executive priorities on iPhone" loading="lazy" decoding="async"></div>
-      </div>
+      <figure class="ai-visual" data-reveal>
+            <div class="device-mosaic">
+              <div class="mosaic-device mosaic-device--web"><img src="/assets/a-ssist/web-workspace.webp" alt="Northstar executive briefing in the A-SSIST web prototype" width="1440" height="900" loading="lazy" decoding="async"></div>
+              <div class="mosaic-device mosaic-device--ipad"><img src="/assets/a-ssist/ipad-priority-home.webp" alt="Executive priorities in the iPad demo" width="834" height="1200" loading="lazy" decoding="async"></div>
+              <div class="mosaic-device mosaic-device--iphone"><img src="/assets/a-ssist/iphone-priority-home.webp" alt="Executive priorities in the iPhone demo" width="424" height="920" loading="lazy" decoding="async"></div>
+            </div>
+        <figcaption class="ai-caption">Northstar demo · Web prototype and native app screens</figcaption>
+      </figure>
     </div>
   </section>
   <section class="assist-example assist-example--organization" aria-labelledby="assist-organization">
@@ -164,6 +215,7 @@
         <a href="/">Product</a>
         <a href="/capabilities/" aria-current="page">Capabilities</a>
         <a href="/implementation/">Implementation</a>
+        <a href="/supply-chain/">Supply Chain</a>
         <a href="/demo/">Request a demo</a>
         <a href="https://nordiclabs.tech/terms/">Terms of Use</a>
         <a href="https://nordiclabs.tech/privacy/">Privacy Policy</a>
