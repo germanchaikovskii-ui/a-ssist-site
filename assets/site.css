@@ -52,7 +52,7 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
 .header-inner, .navigation, .brand { display: flex; align-items: center; }
 .header-inner { justify-content: space-between; gap: 1.5rem; min-height: 75px; }
 .brand { flex: none; gap: .55rem; width: fit-content; font-weight: 680; letter-spacing: .12em; text-decoration: none; }
-.brand img { object-fit: contain; }
+.brand img { object-fit: contain; filter: brightness(0) invert(1); }
 .navigation { gap: clamp(.85rem, 2.8vw, 2.5rem); font-size: .92rem; }
 .navigation a, .footer a { text-decoration: none; }
 .navigation a:not(.button) { color: var(--muted); }
