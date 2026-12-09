@@ -1,0 +1,8 @@
+.legal-page { padding-block: clamp(2.75rem, 7vw, 6rem); }
+.legal-content { max-width: 48rem; }
+.legal-date { margin-top: .9rem; color: var(--muted); font-size: .88rem; }
+.legal-section { margin-top: clamp(1.75rem, 5vw, 3.6rem); padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.legal-section h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+.legal-section p { margin-top: .95rem; color: var(--muted); }
+.legal-section strong, .legal-section a { color: var(--ink); }
+.legal-section a { text-underline-offset: .2em; overflow-wrap: anywhere; }
