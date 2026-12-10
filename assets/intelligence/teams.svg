@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 296" role="img" aria-labelledby="title desc"><title id="title">Four teams, four scoped agents</title><desc id="desc">Each function assigns its agent a source and a task. Findings with evidence feed management briefings.</desc><defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L7 4 1 7" fill="none" stroke="#bdbdb4"/></marker></defs><g font-family="Arial, Helvetica, sans-serif">
+<text x="9" y="29" font-size="15" fill="#ecece4" font-weight="650" text-anchor="start">Operations</text>
+<text x="9" y="47" font-size="13" fill="#bebeb5" font-weight="400" text-anchor="start">Shift log</text>
+<path d="M115 33h17" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="137" y="17" width="179" height="34" rx="3" fill="#202022" stroke="#5f5f5b" />
+<text x="147" y="31" font-size="10" fill="#bebeb5" font-weight="650" text-anchor="start">TASK AGENT</text>
+<text x="147" y="45" font-size="13" fill="#ecece4" font-weight="400" text-anchor="start">Missed milestone</text>
+<path d="M316 33h30" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="346" cy="33" r="2" fill="#ecece4"/>
+<text x="9" y="80" font-size="15" fill="#ecece4" font-weight="650" text-anchor="start">Engineering</text>
+<text x="9" y="98" font-size="13" fill="#bebeb5" font-weight="400" text-anchor="start">Specification</text>
+<path d="M115 84h17" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="137" y="68" width="179" height="34" rx="3" fill="#202022" stroke="#5f5f5b" />
+<text x="147" y="82" font-size="10" fill="#bebeb5" font-weight="650" text-anchor="start">TASK AGENT</text>
+<text x="147" y="96" font-size="13" fill="#ecece4" font-weight="400" text-anchor="start">Revision conflict</text>
+<path d="M316 84h30" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="346" cy="84" r="2" fill="#ecece4"/>
+<text x="9" y="131" font-size="15" fill="#ecece4" font-weight="650" text-anchor="start">Procurement</text>
+<text x="9" y="149" font-size="13" fill="#bebeb5" font-weight="400" text-anchor="start">Supplier schedule</text>
+<path d="M115 135h17" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="137" y="119" width="179" height="34" rx="3" fill="#202022" stroke="#5f5f5b" />
+<text x="147" y="133" font-size="10" fill="#bebeb5" font-weight="650" text-anchor="start">TASK AGENT</text>
+<text x="147" y="147" font-size="13" fill="#ecece4" font-weight="400" text-anchor="start">Delivery risk</text>
+<path d="M316 135h30" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="346" cy="135" r="2" fill="#ecece4"/>
+<text x="9" y="182" font-size="15" fill="#ecece4" font-weight="650" text-anchor="start">Finance</text>
+<text x="9" y="200" font-size="13" fill="#bebeb5" font-weight="400" text-anchor="start">Cost report</text>
+<path d="M115 186h17" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="137" y="170" width="179" height="34" rx="3" fill="#202022" stroke="#5f5f5b" />
+<text x="147" y="184" font-size="10" fill="#bebeb5" font-weight="650" text-anchor="start">TASK AGENT</text>
+<text x="147" y="198" font-size="13" fill="#ecece4" font-weight="400" text-anchor="start">Cost variance</text>
+<path d="M316 186h30" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="346" cy="186" r="2" fill="#ecece4"/>
+<path d="M346 33V228H194V241" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="46" y="247" width="288" height="36" rx="3" fill="#ecece4" stroke="#ecece4" />
+<text x="190" y="270" font-size="16" fill="#19191a" font-weight="650" text-anchor="middle">Linked findings for management</text></g></svg>

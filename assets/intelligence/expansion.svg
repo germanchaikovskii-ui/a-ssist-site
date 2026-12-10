@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 308" role="img" aria-labelledby="title desc"><title id="title">Expand after the results are checked</title><desc id="desc">Start with one workflow, then one department. Add departments and connect findings as permissions and evidence are validated.</desc><defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L7 4 1 7" fill="none" stroke="#bdbdb4"/></marker></defs><g font-family="Arial, Helvetica, sans-serif">
+<rect x="8" y="10" width="364" height="234" rx="12" fill="#242425" stroke="#85857c" />
+<text x="20" y="35" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Connected organization</text>
+<rect x="22" y="49" width="318" height="181" rx="12" fill="#242425" stroke="#85857c" />
+<text x="34" y="74" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Multiple departments</text>
+<rect x="36" y="88" width="262" height="129" rx="12" fill="#242425" stroke="#85857c" />
+<text x="48" y="113" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">One department</text>
+<rect x="50" y="127" width="194" height="77" rx="12" fill="#ecece4" stroke="#85857c" />
+<text x="62" y="152" font-size="16" fill="#19191a" font-weight="650" text-anchor="start">One workflow</text>
+<text x="62" y="180" font-size="13" fill="#19191a" font-weight="400" text-anchor="start">One recurring decision</text>
+<path d="M246 186Q275 188 284 157" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M300 151Q324 142 327 113" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M342 107Q360 88 358 58" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="12" y="269" font-size="14" fill="#f0efe9" font-weight="400" text-anchor="start">Understand the task → Connect approved records</text>
+<text x="12" y="292" font-size="14" fill="#f0efe9" font-weight="400" text-anchor="start">Assign agents → Deliver briefings → Expand</text></g></svg>

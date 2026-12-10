@@ -112,3 +112,14 @@
   .delivery-route .route-arrow { left: 3.125rem; right: auto; top: 4.65rem; bottom: 5px; border: 0; border-left: 1px solid #aaa9a5; }
   .delivery-route .route-arrow::after { right: auto; left: -3.5px; top: auto; bottom: 0; transform: rotate(135deg); }
 }
+
+/* Executive intelligence diagrams keep the same reading order at every width. */
+.intelligence-art { width: 100%; max-width: 36rem; justify-self: center; margin: 0; padding: clamp(.25rem, 1.4vw, 1rem); border-block: 1px solid var(--line); background: #171718; }
+.intelligence-art img { width: 100%; height: auto; }
+.intelligence-section:nth-of-type(odd) { background: #171718; }
+.intelligence-band { border-block: 1px solid var(--line); background: #222223; padding-block: clamp(2rem, 5vw, 4rem); }
+.intelligence-band p { max-width: 56ch; margin-block: .8rem; color: var(--muted); }
+@media (min-width: 761px) and (max-width: 980px) {
+  .ai-chapter-inner:has(.intelligence-art) { grid-template-columns: minmax(0, 1fr); }
+  .ai-chapter-inner:has(.intelligence-art) > * { grid-area: auto; }
+}

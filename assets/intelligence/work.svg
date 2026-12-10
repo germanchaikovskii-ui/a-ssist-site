@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 263" role="img" aria-labelledby="title desc"><title id="title">How the work changes</title><desc id="desc">Managers doing preparation themselves versus agents preparing findings, A-SSIST linking evidence and managers deciding.</desc><defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L7 4 1 7" fill="none" stroke="#bdbdb4"/></marker></defs><g font-family="Arial, Helvetica, sans-serif">
+<text x="14" y="26" font-size="12" fill="#bebeb5" font-weight="650" text-anchor="start">MANUAL PREPARATION</text>
+<text x="199" y="26" font-size="12" fill="#ecece4" font-weight="650" text-anchor="start">WITH INDUSTRIAL AI</text>
+<path d="M188 13V268" fill="none" stroke="#474743" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="22" cy="54" r="3" fill="#ecece4"/>
+<text x="35" y="57" font-size="15" fill="#f0efe9" font-weight="400" text-anchor="start">Find the records</text>
+<path d="M22 61v26" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="22" cy="97" r="3" fill="#ecece4"/>
+<text x="35" y="100" font-size="15" fill="#f0efe9" font-weight="400" text-anchor="start">Collect updates</text>
+<path d="M22 104v26" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="22" cy="140" r="3" fill="#ecece4"/>
+<text x="35" y="143" font-size="15" fill="#f0efe9" font-weight="400" text-anchor="start">Check differences</text>
+<path d="M22 147v26" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="22" cy="183" r="3" fill="#ecece4"/>
+<text x="35" y="186" font-size="15" fill="#f0efe9" font-weight="400" text-anchor="start">Write the report</text>
+<path d="M22 190v26" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="22" cy="226" r="3" fill="#ecece4"/>
+<text x="35" y="229" font-size="15" fill="#f0efe9" font-weight="400" text-anchor="start">Decide what to do</text>
+<rect x="198" y="43" width="172" height="50" rx="3" fill="#222223" stroke="#64645e" />
+<text x="209" y="62" font-size="11" fill="#bebeb5" font-weight="650" text-anchor="start">AGENTS</text>
+<text x="209" y="82" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Prepare findings</text>
+<path d="M284 95v19" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="198" y="119" width="172" height="50" rx="3" fill="#222223" stroke="#64645e" />
+<text x="209" y="138" font-size="11" fill="#bebeb5" font-weight="650" text-anchor="start">A-SSIST</text>
+<text x="209" y="158" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Link the evidence</text>
+<path d="M284 171v19" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="198" y="195" width="172" height="50" rx="3" fill="#ecece4" stroke="#64645e" />
+<text x="209" y="214" font-size="11" fill="#19191a" font-weight="650" text-anchor="start">MANAGERS</text>
+<text x="209" y="234" font-size="16" fill="#19191a" font-weight="650" text-anchor="start">Make the call</text></g></svg>
