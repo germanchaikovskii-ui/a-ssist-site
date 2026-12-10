@@ -1,52 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" role="img" aria-labelledby="title desc"><title id="title">Controlled enterprise environment</title><desc id="desc">Assigned agents check authorized enterprise sources. A-SSIST presents insights and evidence to human decision-makers. An optional gateway checks permitted requests before they reach external models and routes model responses back to the agent.</desc>
-<rect x="4" y="4" width="663" height="480" rx="14" fill="#1b2020" stroke="#68736e"/>
-<text x="24" y="37" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Controlled Enterprise Environment</text>
-<rect x="28" y="59" width="350" height="64" rx="6" fill="#e4e8df" stroke="none"/>
-<text x="48" y="87" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#182522">Human decisions</text>
-<text x="48" y="110" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#26332e">People choose the next action.</text>
-<path d="M50 156v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M54 134L50 128l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M50 249v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M54 227L50 221l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M50 358v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M54 336L50 330l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="28" y="159" width="525" height="63" rx="6" fill="#233b36" stroke="#588077"/>
+<rect x="4" y="4" width="663" height="480" rx="14" fill="#1f1f1f" stroke="#707070"/>
+<text x="24" y="37" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#e8e8e8">Controlled Enterprise Environment</text>
+<rect x="28" y="59" width="350" height="64" rx="6" fill="#e6e6e6" stroke="none"/>
+<text x="48" y="87" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#222222">Human decisions</text>
+<text x="48" y="110" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#303030">People choose the next action.</text>
+<path d="M50 156v-28" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 134L50 128l-4 6" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 249v-28" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 227L50 221l-4 6" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 358v-28" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 336L50 330l-4 6" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="159" width="525" height="63" rx="6" fill="#393939" stroke="#777777"/>
 <g transform="translate(41 168)">
-<path d="M0 0h16v15H0z M3 5h10 M3 9h7" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0h16v15H0z M3 5h10 M3 9h7" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="74" y="181" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">A-SSIST — Executive Intelligence</text>
-<text x="74" y="207" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Insights and evidence for management decisions and actions.</text>
+<text x="74" y="181" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#e8e8e8">A-SSIST — Executive Intelligence</text>
+<text x="74" y="207" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e6e6">Insights and evidence for management decisions and actions.</text>
 <g transform="translate(41 263)">
-<path d="M2 8l6-7 7 7-7 7z M0 8h4m8 0h6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 8l6-7 7 7-7 7z M0 8h4m8 0h6" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="74" y="276" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Specialized AI Agents</text>
-<text x="74" y="302" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Defined responsibilities</text>
-<text x="74" y="325" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Role-based permissions · Authorized sources</text>
+<text x="74" y="276" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#e8e8e8">Specialized AI Agents</text>
+<text x="74" y="302" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e6e6">Defined responsibilities</text>
+<text x="74" y="325" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e6e6">Role-based permissions · Authorized sources</text>
 <g transform="translate(41 374)">
-<path d="M0 3q8-5 16 0v11q-8 5-16 0z M0 4q8 5 16 0 M0 9q8 5 16 0" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 3q8-5 16 0v11q-8 5-16 0z M0 4q8 5 16 0 M0 9q8 5 16 0" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="74" y="387" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Enterprise Data &amp; Systems</text>
-<text x="74" y="413" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">ERP / CRM · Documents · Business processes</text>
-<text x="74" y="436" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Internal information sources</text>
-<rect x="448" y="229" width="198" height="114" rx="6" fill="#282722" stroke="#aa9375"/>
+<text x="74" y="387" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#e8e8e8">Enterprise Data &amp; Systems</text>
+<text x="74" y="413" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e6e6">ERP / CRM · Documents · Business processes</text>
+<text x="74" y="436" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e6e6">Internal information sources</text>
+<rect x="448" y="229" width="198" height="114" rx="6" fill="#272727" stroke="#969696"/>
 <g transform="translate(463 243)">
-<path d="M1 0v17m6-14v11m6-14v17 M0 8h17" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1 0v17m6-14v11m6-14v17 M0 8h17" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="490" y="256" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Optional</text>
-<text x="462" y="285" font-family="Arial, sans-serif" font-weight="650" font-size="17" fill="#e9c89b">Controlled AI Gateway</text>
-<text x="462" y="311" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e6e7e3">Policy checks</text>
-<text x="462" y="332" font-family="Arial, sans-serif" font-size="16" fill="#e6e7e3">Approved fields only</text>
-<path d="M320 266H438" stroke-dasharray="5 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M432 270L438 266l-6 -4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M439 280H320" stroke-dasharray="5 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M326 276L320 280l6 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="822" y="237" width="151" height="99" rx="6" fill="#202021" stroke="#716659"/>
-<text x="835" y="273" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#e9c89b">External AI</text>
-<text x="835" y="298" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#e9c89b">Models</text>
-<path d="M647 265H813" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M807 269L813 265l-6 -4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="674" y="250" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Permitted request</text>
-<path d="M820 302H654" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M660 298L654 302l6 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="679" y="326" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Model response</text>
+<text x="490" y="256" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#b2b2b2">Optional</text>
+<text x="462" y="285" font-family="Arial, sans-serif" font-weight="650" font-size="17" fill="#b2b2b2">Controlled AI Gateway</text>
+<text x="462" y="311" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e6e6e6">Policy checks</text>
+<text x="462" y="332" font-family="Arial, sans-serif" font-size="16" fill="#e6e6e6">Approved fields only</text>
+<path d="M320 266H438" stroke-dasharray="5 4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 270L438 266l-6 -4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M439 280H320" stroke-dasharray="5 4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326 276L320 280l6 4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="822" y="237" width="151" height="99" rx="6" fill="#202020" stroke="#676767"/>
+<text x="835" y="273" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#b2b2b2">External AI</text>
+<text x="835" y="298" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#b2b2b2">Models</text>
+<path d="M647 265H813" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M807 269L813 265l-6 -4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="674" y="250" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#b2b2b2">Permitted request</text>
+<path d="M820 302H654" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660 298L654 302l6 4" fill="none" stroke="#b2b2b2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="679" y="326" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#b2b2b2">Model response</text>
 </svg>
