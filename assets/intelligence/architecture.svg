@@ -11,4 +11,4 @@
 <text x="190" y="239" font-size="16" fill="#ecece4" font-weight="650" text-anchor="middle">Specialized Industrial AI agents</text>
 <path d="M190 260V245" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
 <text x="190" y="280" font-size="15" fill="#bebeb5" font-weight="400" text-anchor="middle">Business processes + approved sources</text>
-<path d="M340 140H357V69H190V52" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/></g></svg>
+<path d="M347 140H358V69H190V51" stroke-width="1.7" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/><circle cx="347" cy="140" r="2.4" fill="#ecece4"/></g></svg>

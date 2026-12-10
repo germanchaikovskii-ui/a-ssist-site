@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 299" role="img" aria-labelledby="title desc"><title id="title">Access and external requests</title><desc id="desc">Approved records stay in the assigned workflow. Managers review findings. An optional route checks requests under an agreed outbound policy.</desc><defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L7 4 1 7" fill="none" stroke="#bdbdb4"/></marker></defs><g font-family="Arial, Helvetica, sans-serif">
 <rect x="10" y="12" width="360" height="192" rx="8" fill="#1c1c1d" stroke="#b4b4aa" />
 <text x="22" y="34" font-size="12" fill="#bebeb5" font-weight="650" text-anchor="start">INSIDE YOUR ORGANIZATION</text>
-<text x="29" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Approved records</text>
-<path d="M160 63h32" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="202" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Role-scoped agent</text>
-<path d="M283 78v31" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="207" y="132" font-size="16" fill="#f0efe9" font-weight="400" text-anchor="start">Linked findings</text>
-<path d="M195 126h-37" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="29" y="132" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Manager reviews</text>
-<path d="M94 143v20" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="29" y="186" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Human decision</text>
-<path d="M320 79V223" fill="none" stroke="#96968f" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="20" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Approved records</text>
+<path d="M171 63h32" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="216" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Role-scoped agent</text>
+<path d="M283 78v31" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="217" y="132" font-size="16" fill="#f0efe9" font-weight="400" text-anchor="start">Linked findings</text>
+<path d="M204 126h-40" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="20" y="132" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Manager reviews</text>
+<path d="M94 143v20" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="20" y="186" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Human decision</text>
+<path d="M342 78H354V222" stroke-dasharray="4 5" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
 <rect x="19" y="230" width="348" height="55" rx="4" fill="none" stroke="#a0a098" stroke-dasharray="5 4"/>
 <text x="30" y="251" font-size="11" fill="#bebeb5" font-weight="650" text-anchor="start">OPTIONAL EXTERNAL REQUEST</text>
 <text x="30" y="272" font-size="16" fill="#f0efe9" font-weight="400" text-anchor="start">Apply agreed rules before sending.</text></g></svg>
