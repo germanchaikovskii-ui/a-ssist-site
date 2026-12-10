@@ -10,6 +10,7 @@
 <path d="M54 227L50 221l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M50 358v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M54 336L50 330l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="159" width="525" height="63" rx="6" fill="#233b36" stroke="#588077"/>
 <g transform="translate(41 168)">
 <path d="M0 0h16v15H0z M3 5h10 M3 9h7" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -33,10 +34,11 @@
 </g>
 <text x="490" y="256" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Optional</text>
 <text x="462" y="285" font-family="Arial, sans-serif" font-weight="650" font-size="17" fill="#e9c89b">Controlled AI Gateway</text>
-<text x="462" y="316" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e6e7e3">Approved fields only</text>
-<path d="M320 266H438" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="462" y="311" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e6e7e3">Policy checks</text>
+<text x="462" y="332" font-family="Arial, sans-serif" font-size="16" fill="#e6e7e3">Approved fields only</text>
+<path d="M320 266H438" stroke-dasharray="5 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M432 270L438 266l-6 -4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M439 280H320" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M439 280H320" stroke-dasharray="5 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M326 276L320 280l6 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="822" y="237" width="151" height="99" rx="6" fill="#202021" stroke="#716659"/>
 <text x="835" y="273" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#e9c89b">External AI</text>
