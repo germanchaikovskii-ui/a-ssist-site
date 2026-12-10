@@ -123,3 +123,10 @@
   .ai-chapter-inner:has(.intelligence-art) { grid-template-columns: minmax(0, 1fr); }
   .ai-chapter-inner:has(.intelligence-art) > * { grid-area: auto; }
 }
+
+#anonymization-gateway .ai-chapter-inner { grid-template-columns: minmax(0, 1fr); }
+#anonymization-gateway .intelligence-art { max-width: none; padding: 0; border: 0; }
+#anonymization-gateway picture, #anonymization-gateway picture img { display: block; }
+@media (max-width: 899px) {
+  #anonymization-gateway .intelligence-art { max-width: 26rem; }
+}

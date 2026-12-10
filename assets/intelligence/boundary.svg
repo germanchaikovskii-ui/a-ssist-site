@@ -1,16 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 299" role="img" aria-labelledby="title desc"><title id="title">Access and external requests</title><desc id="desc">Approved records stay in the assigned workflow. Managers review findings. An optional route checks requests under an agreed outbound policy.</desc><defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L7 4 1 7" fill="none" stroke="#bdbdb4"/></marker></defs><g font-family="Arial, Helvetica, sans-serif">
-<rect x="10" y="12" width="360" height="192" rx="8" fill="#1c1c1d" stroke="#b4b4aa" />
-<text x="22" y="34" font-size="12" fill="#bebeb5" font-weight="650" text-anchor="start">INSIDE YOUR ORGANIZATION</text>
-<text x="20" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Approved records</text>
-<path d="M171 63h32" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="216" y="68" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Role-scoped agent</text>
-<path d="M283 78v31" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="217" y="132" font-size="16" fill="#f0efe9" font-weight="400" text-anchor="start">Linked findings</text>
-<path d="M204 126h-40" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="20" y="132" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Manager reviews</text>
-<path d="M94 143v20" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="20" y="186" font-size="16" fill="#ecece4" font-weight="650" text-anchor="start">Human decision</text>
-<path d="M342 78H354V222" stroke-dasharray="4 5" fill="none" stroke="#bdbdb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="19" y="230" width="348" height="55" rx="4" fill="none" stroke="#a0a098" stroke-dasharray="5 4"/>
-<text x="30" y="251" font-size="11" fill="#bebeb5" font-weight="650" text-anchor="start">OPTIONAL EXTERNAL REQUEST</text>
-<text x="30" y="272" font-size="16" fill="#f0efe9" font-weight="400" text-anchor="start">Apply agreed rules before sending.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" role="img" aria-labelledby="title desc"><title id="title">Controlled enterprise environment</title><desc id="desc">Assigned agents check authorized enterprise sources. A-SSIST presents insights and evidence to human decision-makers. An optional gateway checks permitted requests before they reach external models and routes model responses back to the agent.</desc>
+<rect x="4" y="4" width="663" height="480" rx="14" fill="#1b2020" stroke="#68736e"/>
+<text x="24" y="37" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Controlled Enterprise Environment</text>
+<rect x="28" y="59" width="350" height="64" rx="6" fill="#e4e8df" stroke="none"/>
+<text x="48" y="87" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#182522">Human decisions</text>
+<text x="48" y="110" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#26332e">People choose the next action.</text>
+<path d="M50 156v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 134L50 128l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 249v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 227L50 221l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 358v-28" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 336L50 330l-4 6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(41 168)">
+<path d="M0 0h16v15H0z M3 5h10 M3 9h7" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="74" y="181" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">A-SSIST — Executive Intelligence</text>
+<text x="74" y="207" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Insights and evidence for management decisions and actions.</text>
+<g transform="translate(41 263)">
+<path d="M2 8l6-7 7 7-7 7z M0 8h4m8 0h6" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="74" y="276" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Specialized AI Agents</text>
+<text x="74" y="302" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Defined responsibilities</text>
+<text x="74" y="325" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Role-based permissions · Authorized sources</text>
+<g transform="translate(41 374)">
+<path d="M0 3q8-5 16 0v11q-8 5-16 0z M0 4q8 5 16 0 M0 9q8 5 16 0" fill="none" stroke="#9ed7c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="74" y="387" font-family="Arial, sans-serif" font-weight="650" font-size="22" fill="#9ed7c7">Enterprise Data &amp; Systems</text>
+<text x="74" y="413" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">ERP / CRM · Documents · Business processes</text>
+<text x="74" y="436" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#e6e7e3">Internal information sources</text>
+<rect x="448" y="229" width="198" height="114" rx="6" fill="#282722" stroke="#aa9375"/>
+<g transform="translate(463 243)">
+<path d="M1 0v17m6-14v11m6-14v17 M0 8h17" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="490" y="256" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Optional</text>
+<text x="462" y="285" font-family="Arial, sans-serif" font-weight="650" font-size="17" fill="#e9c89b">Controlled AI Gateway</text>
+<text x="462" y="316" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e6e7e3">Approved fields only</text>
+<path d="M320 266H438" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 270L438 266l-6 -4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M439 280H320" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326 276L320 280l6 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="822" y="237" width="151" height="99" rx="6" fill="#202021" stroke="#716659"/>
+<text x="835" y="273" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#e9c89b">External AI</text>
+<text x="835" y="298" font-family="Arial, sans-serif" font-weight="650" font-size="20" fill="#e9c89b">Models</text>
+<path d="M647 265H813" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M807 269L813 265l-6 -4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="674" y="250" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Permitted request</text>
+<path d="M820 302H654" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660 298L654 302l6 4" fill="none" stroke="#e9c89b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="679" y="326" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#e9c89b">Model response</text>
+</svg>
