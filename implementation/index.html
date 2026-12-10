@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101011">
   <title>Implementing A-SSIST | Controlled AI deployment</title>
-  <meta name="description" content="Scope a pilot, connect approved records, configure specialist agents and validate access, findings and optional external model requests.">
+  <meta name="description" content="Choose one recurring task, give each agent the right records and test permissions and findings with your team.">
   <link rel="canonical" href="https://assist.nordiclabs.tech/implementation/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="A-SSIST">
   <meta property="og:title" content="Implementing A-SSIST | Controlled AI deployment">
-  <meta property="og:description" content="Scope a pilot, connect approved records, configure specialist agents and validate access, findings and optional external model requests.">
+  <meta property="og:description" content="Choose one recurring task, give each agent the right records and test permissions and findings with your team.">
   <meta property="og:url" content="https://assist.nordiclabs.tech/implementation/">
-  <meta property="og:image" content="https://assist.nordiclabs.tech/assets/social.jpg">
-  <meta property="og:image:alt" content="A-SSIST executive briefing on iPad and iPhone">
+  <meta property="og:image" content="https://assist.nordiclabs.tech/assets/a-ssist/web-workspace.webp">
+  <meta property="og:image:alt" content="Executive briefing with priorities and source references">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
@@ -36,7 +36,7 @@
       "@id": "https://assist.nordiclabs.tech/#website",
       "url": "https://assist.nordiclabs.tech/",
       "name": "A-SSIST",
-      "alternateName": "A-SSIST | Your Personal Business Assistant",
+      "alternateName": "A-SSIST | Executive AI Intelligence",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://nordiclabs.tech/#organization"
@@ -47,7 +47,7 @@
       "@id": "https://assist.nordiclabs.tech/#software",
       "name": "A-SSIST",
       "url": "https://assist.nordiclabs.tech/",
-      "description": "A-SSIST is an Executive AI Intelligence workspace designed to bring source-linked briefings, decisions, risks and follow-up into one view for business leaders and their teams.",
+      "description": "A-SSIST brings executive briefings, risks and decisions together with the records behind them.",
       "applicationCategory": "BusinessApplication",
       "publisher": {
         "@id": "https://nordiclabs.tech/#organization"
@@ -68,7 +68,7 @@
       "publisher": {
         "@id": "https://nordiclabs.tech/#organization"
       },
-      "description": "Scope a pilot, connect approved records, configure specialist agents and validate access, findings and optional external model requests.",
+      "description": "Choose one recurring task, give each agent the right records and test permissions and findings with your team.",
       "about": {
         "@id": "https://assist.nordiclabs.tech/#software"
       },
@@ -113,7 +113,7 @@
         <a href="/capabilities/">Capabilities</a>
         <a href="/implementation/" aria-current="page">Implementation</a>
         <a href="/supply-chain/">Supply Chain</a>
-        <a href="/demo/">Request a demo</a>
+        <a href="/demo/">Talk to us</a>
       </nav>
     </div>
   </header>
@@ -121,11 +121,11 @@
 
     <section class="page-intro wrap" aria-labelledby="page-title">
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Implementation</span></nav>
-          <h1 id="page-title">Start with one workflow and its source records</h1>
-      <p class="lead">Start with one recurring task. Agree what the agent can see, check what it produces and review the findings in A-SSIST. Then decide where to expand.</p>
-      <div class="ai-source"><a class="text-link" href="https://nordiclabs.tech/industrial/conventional/reference-solutions/">See the Industrial AI deployment approach at Nordic Labs Tech <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a></div>
+          <h1 id="page-title">Start with the work your team repeats.</h1>
+      <p class="lead">Choose the records, set access and check the results with your team.</p>
+      <div class="ai-source"><a class="text-link" href="https://nordiclabs.tech/industrial/conventional/reference-solutions/">How Nordic Labs Tech sets up Industrial AI <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a></div>
       <nav class="jump-links" aria-label="Implementation on this page">
-        <a href="#implementation-scope">Scope</a><a href="#internal-agents">Internal agents</a><a href="#external-ai">Anonymization gateway</a><a href="#validation">Validation</a><a href="#handover">Pilot handover</a>
+        <a href="#implementation-scope">Scope</a><a href="#internal-agents">Internal agents</a><a href="#external-ai">Anonymization gateway</a><a href="#validation">Validation</a><a href="#handover">Next steps</a>
       </nav>
     </section>
     <section class="ai-chapter" id="implementation-scope" aria-labelledby="implementation-scope-title">
@@ -133,15 +133,15 @@
         <div class="ai-copy" data-reveal>
           <p class="eyebrow">Scope and source records</p>
           <h2 id="implementation-scope-title">Start with a decision your team already makes.</h2>
-          <p>Choose a recurring workflow, such as procurement exceptions, engineering change review or operations briefings. The workflow owner and reviewers agree on the sources, permissions and evidence needed for this decision.</p>
+          <p>Pick a decision your team makes often. Identify who makes it and which records they need.</p>
           <ul class="ai-principles">
-            <li><strong>Scope the pilot.</strong> Agree on the first workflow, where the system will run and how the team will evaluate the result.</li>
+            <li><strong>Agree on the first task.</strong> Agree on the first workflow, where the system will run and how the team will evaluate the result.</li>
           </ul>
         </div>
         <div class="ai-visual" data-reveal>
           <figure class="ai-photo">
             <img src="/assets/industrial-ai/scope.webp" alt="Industrial team mapping the requirements of a workflow" width="1536" height="1024" loading="lazy" decoding="async">
-            <figcaption class="ai-caption">Process assessment and workflow scoping</figcaption>
+
           </figure>
         </div>
       </div>
@@ -149,9 +149,9 @@
     <section class="ai-chapter ai-chapter--raised ai-chapter--reverse" id="internal-agents" aria-labelledby="internal-agents-title">
       <div class="wrap ai-chapter-inner">
         <div class="ai-copy" data-reveal>
-          <p class="eyebrow">Pilot-dependent · Internal agent configuration</p>
+          <p class="eyebrow">Specialist agents</p>
           <h2 id="internal-agents-title">Give each specialist agent a defined role.</h2>
-          <p>One agent might classify a contractor submission, another might compare it with a requirement, and a third might assemble a briefing. Configure which sources each agent may access and retain links to the underlying records and revisions.</p>
+          <p>Give each agent a specific task, such as checking a submission against a requirement. Choose its sources and keep the reference with each finding.</p>
           <ul class="ai-principles">
             <li><strong>Keep responsibility clear.</strong> Assign review and approval to the people responsible for the workflow.</li>
           </ul>
@@ -159,7 +159,7 @@
         <div class="ai-visual" data-reveal>
           <figure class="ai-photo">
             <img src="/assets/industrial-ai/configure.webp" alt="Engineers reviewing an industrial workflow alongside a workstation" width="1536" height="1024" loading="lazy" decoding="async">
-            <figcaption class="ai-caption">Agent configuration against an agreed workflow</figcaption>
+
           </figure>
         </div>
       </div>
@@ -167,9 +167,9 @@
     <section class="ai-chapter" id="external-ai" aria-labelledby="external-ai-title">
       <div class="wrap ai-chapter-inner">
         <div class="ai-copy" data-reveal>
-          <p class="eyebrow">Optional in a scoped pilot</p>
+          <p class="eyebrow">Optional external AI</p>
           <h2 id="external-ai-title">Set the rules for requests that leave the organization.</h2>
-          <p>If an external model is part of the pilot, agree what can leave the organization and how requests are checked. Verify the gateway and access rules against the agreed policy before expanding the pilot.</p>
+          <p>External models are optional. Before connecting one, set and test rules for the fields it may receive and the requests it must reject.</p>
           <ul class="ai-principles">
             <li><strong>Minimize and sanitize.</strong> Remove fields the task does not need and remove or mask identifying or sensitive details under the agreed rules.</li>
             <li><strong>Check the destination.</strong> Release a request only when its content, purpose and model destination are approved. Route other requests internally or hold them for review.</li>
@@ -179,15 +179,15 @@
         </div>
         <div class="ai-visual" data-reveal>
           <figure class="ai-diagram">
-            <figcaption>Optional in a scoped pilot · Route to an external AI model</figcaption>
+            <figcaption>When a request goes outside</figcaption>
             <ol class="ai-boundary-flow">
-              <li class="ai-boundary-node"><strong>Internal agents</strong> Work with the original records inside the organization’s controlled environment.</li>
+              <li class="ai-boundary-node"><strong>Internal agents</strong> Read only the records assigned to the task.</li>
               <li class="ai-boundary-edge"><span aria-hidden="true">↓</span> Request for external analysis</li>
-              <li class="ai-boundary-node ai-boundary-node--gate"><strong>Anonymization gateway</strong> Minimize the request, remove or mask identifying details and check it against the agreed policy.</li>
-              <li class="ai-boundary-edge"><span aria-hidden="true">↓</span> Policy-approved, sanitized request only</li>
-              <li class="ai-boundary-node ai-boundary-node--external"><strong>Approved external model</strong> Returns an answer for assessment inside the organization.</li>
+              <li class="ai-boundary-node ai-boundary-node--gate"><strong>Anonymization gateway</strong> Remove unnecessary details and check the request against your rules.</li>
+              <li class="ai-boundary-edge"><span aria-hidden="true">↓</span> Send approved details</li>
+              <li class="ai-boundary-node ai-boundary-node--external"><strong>Approved external model</strong> Returns an answer for your team to check.</li>
             </ol>
-            <p class="ai-boundary-note">If the gateway cannot sufficiently sanitize the request or the destination is outside policy, the request stays internal for processing or review.</p>
+            <p class="ai-boundary-note">Set the gateway to hold requests that fall outside your rules.</p>
           </figure>
         </div>
       </div>
@@ -197,13 +197,13 @@
         <div class="ai-copy" data-reveal>
           <p class="eyebrow">Validation with your team</p>
           <h2 id="validation-title">Check the findings and test the access boundaries.</h2>
-          <p>Reconcile sample findings with source records, exercise permitted and blocked external requests, and verify what internal roles and selected partners can see. Use the results to decide whether to widen the scope.</p>
-          <a class="text-link" href="https://nordiclabs.tech/industrial/conventional/#security">Read about controlled integration at Nordic Labs Tech <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a>
+          <p>Compare findings with the original records. Test which requests go through, which stay inside and what each role can see.</p>
+          <a class="text-link" href="https://nordiclabs.tech/industrial/conventional/#security">How Nordic Labs Tech checks access <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a>
         </div>
         <div class="ai-visual" data-reveal>
           <figure class="ai-photo">
             <img src="/assets/industrial-ai/validate.webp" alt="Industrial staff checking documents and source evidence together" width="1536" height="1024" loading="lazy" decoding="async">
-            <figcaption class="ai-caption">Validation with the people who own the workflow</figcaption>
+
           </figure>
         </div>
       </div>
@@ -211,15 +211,15 @@
     <section class="ai-chapter" id="handover" aria-labelledby="handover-title">
       <div class="wrap ai-chapter-inner">
         <div class="ai-copy" data-reveal>
-          <p class="eyebrow">Pilot handover</p>
+          <p class="eyebrow">Next steps</p>
           <h2 id="handover-title">Put reviewed findings in the hands of the right people.</h2>
-          <p>After the reviewers validate the pilot, the workflow owners decide which roles and sources to include next.</p>
+          <p>Once your team trusts the results, choose the next task and who needs access.</p>
           <a class="text-link" href="/supply-chain/">See how partner access can work <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a>
         </div>
         <div class="ai-visual" data-reveal>
           <figure class="ai-photo ai-photo--screen">
-            <img src="/assets/a-ssist/web-workspace.webp" alt="Northstar executive briefing in the A-SSIST web prototype" width="1440" height="900" loading="lazy" decoding="async">
-            <figcaption class="ai-caption">A-SSIST web prototype · Illustrative Northstar data</figcaption>
+            <img src="/assets/a-ssist/web-workspace.webp" alt="Executive briefing with priorities and source references" width="1440" height="900" loading="lazy" decoding="async">
+            <figcaption class="ai-caption">Priorities for the next team meeting</figcaption>
           </figure>
         </div>
       </div>
@@ -227,7 +227,7 @@
     <section class="end-panel">
       <div class="wrap end-inner" data-reveal>
         <div><h2>Discuss your first workflow.</h2><p>Tell us which teams, modules or data sources you would like to connect.</p></div>
-        <a class="button" href="/demo/">Request a demo <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a>
+        <a class="button" href="/demo/">Talk to us <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a>
       </div>
     </section>
 
@@ -245,7 +245,7 @@
         <a href="/capabilities/">Capabilities</a>
         <a href="/implementation/" aria-current="page">Implementation</a>
         <a href="/supply-chain/">Supply Chain</a>
-        <a href="/demo/">Request a demo</a>
+        <a href="/demo/">Talk to us</a>
         <a href="/terms/">Terms of Use</a>
         <a href="/privacy/">Privacy Policy</a>
       </nav>
