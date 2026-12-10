@@ -92,6 +92,7 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
 .hero-copy .lead { max-width: 39rem; color: #e2e1de; }
 .hero-control { position: absolute; right: max(24px, calc((100% - var(--content)) / 2)); bottom: 1.3rem; }
 .hero-control button {
+  min-inline-size: 6.5rem;
   min-height: 44px;
   padding: .45rem .8rem;
   border: 1px solid #ffffff62;
@@ -202,3 +203,7 @@ h3 { font-weight: 620; font-size: 1.18rem; letter-spacing: -.02em; }
   .hero-copy { max-width: 34rem; }
   .assist-devices, .assist-examples-media { gap: 1.1rem; }
 }
+
+.evidence-cases h3 { margin-top: 2rem; }
+.evidence-cases p { max-width: 65ch; }
+.evidence-cases a { display: inline-block; margin-top: .5rem; }

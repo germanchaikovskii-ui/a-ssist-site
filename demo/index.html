@@ -20,6 +20,81 @@
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/assets/site-chrome.css">
   <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nordiclabs.tech/#organization",
+      "name": "Nordic Labs Tech Oy",
+      "url": "https://nordiclabs.tech/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://assist.nordiclabs.tech/#website",
+      "url": "https://assist.nordiclabs.tech/",
+      "name": "A-SSIST",
+      "alternateName": "A-SSIST | Your Personal Business Assistant",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://nordiclabs.tech/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://assist.nordiclabs.tech/#software",
+      "name": "A-SSIST",
+      "url": "https://assist.nordiclabs.tech/",
+      "description": "A-SSIST is an Executive AI Intelligence workspace designed to bring source-linked briefings, decisions, risks and follow-up into one view for business leaders and their teams.",
+      "applicationCategory": "BusinessApplication",
+      "publisher": {
+        "@id": "https://nordiclabs.tech/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://assist.nordiclabs.tech/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://assist.nordiclabs.tech/demo/#webpage",
+      "url": "https://assist.nordiclabs.tech/demo/",
+      "name": "Request an executive demo | A-SSIST",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://assist.nordiclabs.tech/#website"
+      },
+      "publisher": {
+        "@id": "https://nordiclabs.tech/#organization"
+      },
+      "about": {
+        "@id": "https://assist.nordiclabs.tech/#software"
+      },
+      "breadcrumb": {
+        "@id": "https://assist.nordiclabs.tech/demo/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://assist.nordiclabs.tech/demo/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://assist.nordiclabs.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Request a demo",
+          "item": "https://assist.nordiclabs.tech/demo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,11 +117,12 @@
   </header>
   <main id="main">
 
-    <section class="demo-hero" aria-labelledby="page-title">
+    <section id="access" class="demo-hero" aria-labelledby="page-title">
       <div class="wrap demo-inner">
         <div>
-          <h1 id="page-title">See A-SSIST in action.</h1>
-          <p class="lead">See how executives and teams use A-SSIST on the web, iPhone and iPad. Tell us which workflows and data sources you would like to connect.</p>
+          <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Request a demo</span></nav>
+          <h1 id="page-title"><span id="assist-contact-title">See A-SSIST in action.</span></h1>
+          <p class="lead">Walk through the Northstar demonstration and discuss one workflow you want to improve. We can show what an executive briefing looks like, where source references appear and how a pilot would be scoped. This demonstration does not imply public availability or a ready-made integration.</p>
           <div class="actions"><a class="button" href="mailto:a-ssist@nordiclabs.tech?subject=A-SSIST%20executive%20demo">Email us to request a demo <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5l9-9m-6 0h6v6"/></svg></a></div>
           <a class="contact-email" href="mailto:a-ssist@nordiclabs.tech">a-ssist@nordiclabs.tech</a>
         </div>
@@ -58,6 +134,7 @@
       </div>
     </section>
 
+  <nav class="wrap jump-links" aria-label="Related workflows"><a href="/capabilities/">Explore capabilities</a> <a href="/implementation/#implementation-scope">Scope a pilot</a></nav>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

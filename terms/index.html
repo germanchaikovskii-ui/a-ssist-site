@@ -21,6 +21,43 @@
   <link rel="stylesheet" href="/assets/site-chrome.css">
   <link rel="stylesheet" href="/assets/legal.css">
   <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nordiclabs.tech/#organization",
+      "name": "Nordic Labs Tech Oy",
+      "url": "https://nordiclabs.tech/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://assist.nordiclabs.tech/#website",
+      "url": "https://assist.nordiclabs.tech/",
+      "name": "A-SSIST",
+      "alternateName": "A-SSIST | Your Personal Business Assistant",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://nordiclabs.tech/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://assist.nordiclabs.tech/terms/#webpage",
+      "url": "https://assist.nordiclabs.tech/terms/",
+      "name": "Terms of Use | A-SSIST",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://assist.nordiclabs.tech/#website"
+      },
+      "publisher": {
+        "@id": "https://nordiclabs.tech/#organization"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>

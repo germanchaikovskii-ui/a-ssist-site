@@ -60,7 +60,13 @@
   }
   .site-header.is-enhanced .navigation.is-open { display: flex; }
   .site-header.is-enhanced .navigation a { padding-inline: 9px; }
-  .site-header:not(.is-enhanced) .header-inner { flex-wrap: wrap; padding-block: 12px; }
+  /* Keep the unenhanced links reachable by touch and keyboard in the same header height. */
+  .site-header:not(.is-enhanced) .navigation {
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 4px;
+  }
 }
 @media (max-width: 760px) {
   .site-header .wrap, .site-footer .wrap { width: calc(100% - 32px); }
